@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="10/23/2025 00:26:19" ReportInfo.Modified="10/27/2025 12:40:38" ReportInfo.CreatorVersion="2013.2.3.0">
+  <Dictionary>
+    <XmlDataConnection Name="Connection" ConnectionString="rijcmlqmmfdjkQxfe1iwShBNGpud+6uHoR9yHla1IOYUV86X/7+zdef4ahShCuq6VOoGdTSlQE/VTjLQXRSNbXZc+XU5IkmArzfSNYCI0rQ8R4CE0I=">
+      <TableDataSource Name="DiagnosticCode" Alias="DiagnosticCodes" DataType="System.Int32" Enabled="true" TableName="DiagnosticCode">
+        <Column Name="CodeId" Enabled="false" DataType="System.String"/>
+        <Column Name="CodeName" DataType="System.String"/>
+        <Column Name="CodeDescription" DataType="System.String"/>
+        <Column Name="CodePossible" Enabled="false" DataType="System.String"/>
+      </TableDataSource>
+    </XmlDataConnection>
+  </Dictionary>
+  <ReportPage Name="Page1">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="47.25">
+      <TextObject Name="Text1" Left="198.45" Top="9.45" Width="226.8" Height="28.35" Text="Список помилок" HorzAlign="Center" Font="Times New Roman, 18pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="49.75" Width="718.2" Height="18.9">
+      <TextObject Name="Text3" Width="94.5" Height="18.9" Border.Lines="All" Text="№" HorzAlign="Center" Font="Times New Roman, 12pt"/>
+      <TextObject Name="Text5" Left="94.5" Width="94.5" Height="18.9" Border.Lines="All" Text="Код помилки" HorzAlign="Center" Font="Times New Roman, 12pt"/>
+      <TextObject Name="Text7" Left="189" Width="387.45" Height="18.9" Border.Lines="All" Text="Назва" HorzAlign="Center" Font="Times New Roman, 12pt"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="71.15" Width="718.2" Height="18.9" DataSource="DiagnosticCode">
+      <TextObject Name="Text2" Width="94.5" Height="18.9" Border.Lines="All" Text="[Row#]" HorzAlign="Center" Font="Times New Roman, 12pt"/>
+      <TextObject Name="Text4" Left="94.5" Width="94.5" Height="18.9" Border.Lines="All" Text="[DiagnosticCode.CodeName]" HorzAlign="Center" Font="Times New Roman, 12pt"/>
+      <TextObject Name="Text6" Left="189" Width="387.45" Height="18.9" Border.Lines="All" Text="[DiagnosticCode.CodeDescription]" Font="Times New Roman, 12pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="92.55" Width="718.2" Height="18.9"/>
+  </ReportPage>
+</Report>

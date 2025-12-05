@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfDiagnosticCode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DiagnosticCode>
+    <CodeId>1</CodeId>
+    <CodeName>P0171</CodeName>
+    <CodeDescription> Збіднена суміш повітря-паливо, банк 1</CodeDescription>
+    <CodePossible>Перевірка системи впуску, датчиків кисню, форсунок, системи подачі палива та системи запалення.</CodePossible>
+  </DiagnosticCode>
+  <DiagnosticCode>
+    <CodeId>2</CodeId>
+    <CodeName>P0442</CodeName>
+    <CodeDescription>Маленький витік парів палива</CodeDescription>
+    <CodePossible>Діагностика системи контролю випаровування, перевірка кришки бака палива, системи паливної пари, датчиків та компонентів. Можливо, знадобиться заміна або ремонт пошкоджених компонентів системи контролю випаровувань.</CodePossible>
+  </DiagnosticCode>
+  <DiagnosticCode>
+    <CodeId>3</CodeId>
+    <CodeName>P0505</CodeName>
+    <CodeDescription>Низький оберт холостого ходу</CodeDescription>
+    <CodePossible>Діагностика системи регулювання холостого ходу, перевірка клапана IAC, датчика положення дросельної заслінки, проводки та модуля двигуна, що управляє.</CodePossible>
+  </DiagnosticCode>
+  <DiagnosticCode>
+    <CodeId>4</CodeId>
+    <CodeName>P0700</CodeName>
+    <CodeDescription>Загальна помилка контролю системи трансмісії</CodeDescription>
+    <CodePossible>діагностика, перевірка компонентів та проводки для пошуку та усунення причин проблеми в системі управління передачею.</CodePossible>
+  </DiagnosticCode>
+  <DiagnosticCode>
+    <CodeId>5</CodeId>
+    <CodeName>P1135</CodeName>
+    <CodeDescription>Недостатня активність нагрівача датчика кисню, банк 1, датчик 1</CodeDescription>
+    <CodePossible>діагностика системи впуску та системи керування двигуном, перевірка нагрівача датчика кисню, електричні з'єднання та блок керування двигуном.</CodePossible>
+  </DiagnosticCode>
+  <DiagnosticCode>
+    <CodeId>6</CodeId>
+    <CodeName>P0300</CodeName>
+    <CodeDescription>Випадкові/множинні пропуски запалювання</CodeDescription>
+    <CodePossible>Діагностика, перевірка системи запалення, системи впуску та випуску, а також необхідних датчиків та компонентів, щоб знайти та усунути причину пропусків запалювання.</CodePossible>
+  </DiagnosticCode>
+</ArrayOfDiagnosticCode>
